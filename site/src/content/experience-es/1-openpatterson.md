@@ -3,7 +3,7 @@ org: Open Patterson
 website: https://www.openpatterson.org/
 position: Desarrollador Full Stack
 location: Remoto
-duration: Abr, 2023 — Presente
+duration: Abr, 2023 — Q1 2026
 ---
   &bull; Diseñé, desarrollé y mantuve aplicaciones web alojadas en la nube para aumentar el acceso público a información del gobierno local, incluyendo agendas, reuniones y registros del consejo municipal.  
   &bull; Lideré la migración de una aplicación PHP heredada en servidores locales a la infraestructura de AWS, mejorando la confiabilidad, escalabilidad y mantenibilidad del sistema.  
